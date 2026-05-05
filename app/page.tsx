@@ -15,6 +15,7 @@ export default async function Home() {
         <nav style={{ display: 'flex', gap: '1.5rem' }}>
           <a href="/" style={{ color: '#aaa', textDecoration: 'none', fontSize: '14px' }}>Home</a>
           <a href="/about" style={{ color: '#aaa', textDecoration: 'none', fontSize: '14px' }}>About</a>
+          <a href="/submit" style={{ color: '#7c6af7', textDecoration: 'none', fontSize: '14px', border: '1px solid #2d2b5e', padding: '6px 14px', borderRadius: '20px' }}>Write for us</a>
         </nav>
       </header>
 
