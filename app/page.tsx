@@ -6,7 +6,7 @@ export default async function Home() {
   return (
     <main style={{ padding: '2rem' }}>
       <h1>My Blog</h1>
-      {posts.map(post => (
+      {posts.map((post: any) => (
         <div key={post.id} style={{ margin: '1.5rem 0' }}>
           <Link href={`/${post.slug}`}>
             <h2>{post.title}</h2>
